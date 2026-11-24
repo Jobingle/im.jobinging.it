@@ -114,12 +114,15 @@ class Gameygamerson:
             [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,1,1,1,1,1,1],
             [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
             [1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]]
-        self.player = Player(50,250,TILESIZE,TILESIZE)
+        self.player = Player(500,20,TILESIZE,TILESIZE)
         #Danly Daniel
-        self.enemyX = enemyX(500, 500 , TILESIZE,TILESIZE, self.matrix, "U", self.player)
-        self.enemyX2 = enemyX(750, 750 , TILESIZE,TILESIZE, self.matrix, "D", self.player)
-        self.enemyX3 = enemyX(1000, 750 ,TILESIZE,TILESIZE, self.matrix, "L", self.player)
-        self.enemyX4 = enemyX(250, 250 ,TILESIZE,TILESIZE, self.matrix, "R", self.player)
+        self.enemyX = enemyX(39, 600 , TILESIZE,TILESIZE, self.matrix, "U", self.player)
+        #beastie
+        self.enemyX2 = enemyX(700, 200 , TILESIZE,TILESIZE, self.matrix, "D", self.player)
+        #stan
+        self.enemyX3 = enemyX(1250, 750 ,TILESIZE,TILESIZE, self.matrix, "L", self.player)
+        #James
+        self.enemyX4 = enemyX(500, 550 ,TILESIZE,TILESIZE, self.matrix, "R", self.player)
         self.all_sprites.add(self.player)
         self.all_sprites.add(self.enemyX)
         self.all_sprites.add(self.enemyX2)
